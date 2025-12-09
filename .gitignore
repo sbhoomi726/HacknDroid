@@ -1,0 +1,10 @@
+**/__pycache__/
+.jython_cache/
+.venv/
+.frida-agent/
+.tmp
+dependencies/
+config.ini
+results
+avds/
+TO-DO.md
